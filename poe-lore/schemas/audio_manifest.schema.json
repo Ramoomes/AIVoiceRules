@@ -1,0 +1,13 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"PoE Lore audio manifest",
+  "type":"object",
+  "required":["episode","version","status","script_sha256_utf8_no_final_lf","narration_sha256_utf8_no_final_lf","effective_wpm","totals","blocks"],
+  "properties":{
+    "episode":{"type":"string","pattern":"^EP[0-9]{3}$"},
+    "version":{"const":1},
+    "status":{"const":"text_only"},
+    "effective_wpm":{"type":"number","exclusiveMinimum":0},
+    "blocks":{"type":"array","minItems":1,"items":{"type":"object","required":["id","words","characters","seconds_est","sha256_utf8_no_final_lf","takes","actual_seconds","status"],"properties":{"id":{"type":"string","pattern":"^EP[0-9]{3}-A[0-9]{3}$"},"words":{"type":"integer","minimum":1},"characters":{"type":"integer","minimum":1},"seconds_est":{"type":"number","exclusiveMinimum":0},"actual_seconds":{"type":"null"},"status":{"const":"not_generated"},"takes":{"type":"array","minItems":1}}}}
+  }
+}

@@ -1,0 +1,440 @@
+{
+  "version": "1.0",
+  "scope_as_of": "2026-12-31",
+  "planning_assumptions": {
+    "rate": "120 слов/мин с паузами, редакторская гипотеза, не измерение голоса",
+    "macroblock": "3 мин как смысловая группа, НЕ один запрос к синтезатору",
+    "sound_take": "15–25 секунд после короткой пробы; оценка без повторов",
+    "visual_shot": "центральный сценарий 25 секунд; диапазон 10–30",
+    "timings_status": "estimates_until_recorded",
+    "order": "ID — экранный порядок, а не доказательство очередности древностей/лиг или даты событий"
+  },
+  "totals": {
+    "seasons": 7,
+    "episodes": 51,
+    "target_minutes": 1011,
+    "target_words": 121320,
+    "planned_editorial_audio_blocks": 352,
+    "potential_shorts_min": 104,
+    "potential_shorts_max": 208,
+    "planned_visual_shots_25s": 2445,
+    "projected_synthesis_take_range": [
+      2445,
+      4044
+    ],
+    "projected_visual_range": [
+      2022,
+      6066
+    ]
+  },
+  "seasons": [
+    {
+      "id": "S01",
+      "name": "Следы до летописей",
+      "note": "Датировка относительна: здесь порядок вопросов, а не шкала с датами.",
+      "episodes": [
+        "EP001",
+        "EP002",
+        "EP003",
+        "EP004",
+        "EP005"
+      ]
+    },
+    {
+      "id": "S02",
+      "name": "Когда появились летописцы",
+      "note": "Культуры частично современны. Для каждой переход от свидетельства к датировке обосновывается отдельно.",
+      "episodes": [
+        "EP006",
+        "EP007",
+        "EP008",
+        "EP009",
+        "EP010",
+        "EP011",
+        "EP012"
+      ]
+    },
+    {
+      "id": "S03",
+      "name": "Столица, корона и катастрофа",
+      "note": "Ось сезона — имперское летосчисление. Номер лиги и год патча в него не переводятся.",
+      "episodes": [
+        "EP013",
+        "EP014",
+        "EP015",
+        "EP016",
+        "EP017",
+        "EP018",
+        "EP019"
+      ]
+    },
+    {
+      "id": "S04",
+      "name": "Изгнанник и пробуждение богов",
+      "note": "Последовательность поступков протагониста здесь фиксирована кампанией; побочные маршруты имеют параллельные ветви.",
+      "episodes": [
+        "EP020",
+        "EP021",
+        "EP022",
+        "EP023",
+        "EP024",
+        "EP025",
+        "EP026",
+        "EP027",
+        "EP028"
+      ]
+    },
+    {
+      "id": "S05",
+      "name": "После Китавы: карты, память и чужие миры",
+      "note": "Атлас первой игры пережил смену действующих сюжетных версий. Порядок обновлений отмечает пересмотр перспективы, а не число походов одного героя.",
+      "episodes": [
+        "EP029",
+        "EP030",
+        "EP031",
+        "EP032",
+        "EP033",
+        "EP034",
+        "EP035",
+        "EP036",
+        "EP037",
+        "EP038"
+      ]
+    },
+    {
+      "id": "S06",
+      "name": "Новое семя",
+      "note": "Две разные шкалы: двадцатилетнее воспоминание героя и фактический путь нового изгнанника. В третьем акте пересекаются прошлое ваал и настоящее героя.",
+      "episodes": [
+        "EP039",
+        "EP040",
+        "EP041",
+        "EP042",
+        "EP043",
+        "EP044",
+        "EP045",
+        "EP046",
+        "EP047"
+      ]
+    },
+    {
+      "id": "S07",
+      "name": "После новой кампании",
+      "note": "Очередность — по доступу к заданиям либо по сообщаемой зависимости; в параллельных ветвях разрешён другой порядок.",
+      "episodes": [
+        "EP048",
+        "EP049",
+        "EP050",
+        "EP051"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "id": "EP001",
+      "season": "S01",
+      "youtube_title": "Что Каландра действительно видела в начале мира?",
+      "card_file": "seasons/S01/episode_cards.json"
+    },
+    {
+      "id": "EP002",
+      "season": "S01",
+      "youtube_title": "Кто помнит Рэкласт до людей?",
+      "card_file": "seasons/S01/episode_cards.json"
+    },
+    {
+      "id": "EP003",
+      "season": "S01",
+      "youtube_title": "Зачем Предтечам понадобились четыре Эдикта?",
+      "card_file": "seasons/S01/episode_cards.json"
+    },
+    {
+      "id": "EP004",
+      "season": "S01",
+      "youtube_title": "Зачем Грех вырастил Зверя под горой?",
+      "card_file": "seasons/S01/episode_cards.json"
+    },
+    {
+      "id": "EP005",
+      "season": "S01",
+      "youtube_title": "Куда, по вере каруи, уходят мёртвые?",
+      "card_file": "seasons/S01/episode_cards.json"
+    },
+    {
+      "id": "EP006",
+      "season": "S02",
+      "youtube_title": "Как два народа запомнили первую встречу?",
+      "card_file": "seasons/S02/episode_cards.json"
+    },
+    {
+      "id": "EP007",
+      "season": "S02",
+      "youtube_title": "Что ваал умели делать с камнями и душами?",
+      "card_file": "seasons/S02/episode_cards.json"
+    },
+    {
+      "id": "EP008",
+      "season": "S02",
+      "youtube_title": "Чей храм находит Альва и кому служит Мастер испытаний?",
+      "card_file": "seasons/S02/episode_cards.json"
+    },
+    {
+      "id": "EP009",
+      "season": "S02",
+      "youtube_title": "Почему царица ваал заинтересовалась Зерфи?",
+      "card_file": "seasons/S02/episode_cards.json"
+    },
+    {
+      "id": "EP010",
+      "season": "S02",
+      "youtube_title": "Почему у ваал есть руины и живой город одновременно?",
+      "card_file": "seasons/S02/episode_cards.json"
+    },
+    {
+      "id": "EP011",
+      "season": "S02",
+      "youtube_title": "Что осталось от первой экспедиции калгууран?",
+      "card_file": "seasons/S02/episode_cards.json"
+    },
+    {
+      "id": "EP012",
+      "season": "S02",
+      "youtube_title": "Кто вправе рассказать историю Яманры?",
+      "card_file": "seasons/S02/episode_cards.json"
+    },
+    {
+      "id": "EP013",
+      "season": "S03",
+      "youtube_title": "Почему азмири поселились среди руин ваал?",
+      "card_file": "seasons/S03/episode_cards.json"
+    },
+    {
+      "id": "EP014",
+      "season": "S03",
+      "youtube_title": "Кем считала своих соседей Вечная империя?",
+      "card_file": "seasons/S03/episode_cards.json"
+    },
+    {
+      "id": "EP015",
+      "season": "S03",
+      "youtube_title": "Почему корону стали разыгрывать в Лабиринте?",
+      "card_file": "seasons/S03/episode_cards.json"
+    },
+    {
+      "id": "EP016",
+      "season": "S03",
+      "youtube_title": "Кому служили Малахай, Шавронн и Малигаро?",
+      "card_file": "seasons/S03/episode_cards.json"
+    },
+    {
+      "id": "EP017",
+      "season": "S03",
+      "youtube_title": "Как поэт, вождь и полководец свергли императора?",
+      "card_file": "seasons/S03/episode_cards.json"
+    },
+    {
+      "id": "EP018",
+      "season": "S03",
+      "youtube_title": "Как проект спасения стал последним делом империи?",
+      "card_file": "seasons/S03/episode_cards.json"
+    },
+    {
+      "id": "EP019",
+      "season": "S03",
+      "youtube_title": "Почему изгнанников отправляли на Рэкласт?",
+      "card_file": "seasons/S03/episode_cards.json"
+    },
+    {
+      "id": "EP020",
+      "season": "S04",
+      "youtube_title": "Как на побережье встретились ссылка, тюрьма и кораблекрушения?",
+      "card_file": "seasons/S04/episode_cards.json"
+    },
+    {
+      "id": "EP021",
+      "season": "S04",
+      "youtube_title": "Что именно разбудил изгнанник в руинах ваал?",
+      "card_file": "seasons/S04/episode_cards.json"
+    },
+    {
+      "id": "EP022",
+      "season": "S04",
+      "youtube_title": "Что город мёртвых сохранил о живых?",
+      "card_file": "seasons/S04/episode_cards.json"
+    },
+    {
+      "id": "EP023",
+      "season": "S04",
+      "youtube_title": "Что Вера и Владыка искали в Сарне?",
+      "card_file": "seasons/S04/episode_cards.json"
+    },
+    {
+      "id": "EP024",
+      "season": "S04",
+      "youtube_title": "Почему Каом и Дарессо всё ещё сражаются?",
+      "card_file": "seasons/S04/episode_cards.json"
+    },
+    {
+      "id": "EP025",
+      "season": "S04",
+      "youtube_title": "Почему изгнанник возвращается в Ориат и проигрывает?",
+      "card_file": "seasons/S04/episode_cards.json"
+    },
+    {
+      "id": "EP026",
+      "season": "S04",
+      "youtube_title": "Почему возвращение той же дорогой ведёт в другой мир?",
+      "card_file": "seasons/S04/episode_cards.json"
+    },
+    {
+      "id": "EP027",
+      "season": "S04",
+      "youtube_title": "Почему в столице спорят сами Солнце и Луна?",
+      "card_file": "seasons/S04/episode_cards.json"
+    },
+    {
+      "id": "EP028",
+      "season": "S04",
+      "youtube_title": "Как Грех и Невинность дошли до союза против Китавы?",
+      "card_file": "seasons/S04/episode_cards.json"
+    },
+    {
+      "id": "EP029",
+      "season": "S05",
+      "youtube_title": "Почему Зана ищет в Атласе отца, а находит Создателя?",
+      "card_file": "seasons/S05/episode_cards.json"
+    },
+    {
+      "id": "EP030",
+      "season": "S05",
+      "youtube_title": "Как спасители Атласа стали Завоевателями?",
+      "card_file": "seasons/S05/episode_cards.json"
+    },
+    {
+      "id": "EP031",
+      "season": "S05",
+      "youtube_title": "Почему Мейвен просит повторить бой?",
+      "card_file": "seasons/S05/episode_cards.json"
+    },
+    {
+      "id": "EP032",
+      "season": "S05",
+      "youtube_title": "Чью память ищет Игон Цезерий?",
+      "card_file": "seasons/S05/episode_cards.json"
+    },
+    {
+      "id": "EP033",
+      "season": "S05",
+      "youtube_title": "Кто возвращал мёртвых в Бессмертном синдикате?",
+      "card_file": "seasons/S05/episode_cards.json"
+    },
+    {
+      "id": "EP034",
+      "season": "S05",
+      "youtube_title": "Как различить Разлом, Дикий лес и чужую версию мира?",
+      "card_file": "seasons/S05/episode_cards.json"
+    },
+    {
+      "id": "EP035",
+      "season": "S05",
+      "youtube_title": "Как Кингсмарш перестал быть стройкой?",
+      "card_file": "seasons/S05/episode_cards.json"
+    },
+    {
+      "id": "EP036",
+      "season": "S05",
+      "youtube_title": "Зачем Варашта открывает мираж?",
+      "card_file": "seasons/S05/episode_cards.json"
+    },
+    {
+      "id": "EP037",
+      "season": "S05",
+      "youtube_title": "Зачем на морское дно брать огонь?",
+      "card_file": "seasons/S05/episode_cards.json"
+    },
+    {
+      "id": "EP038",
+      "season": "S05",
+      "youtube_title": "Что известно о цели ведьминских обрядов?",
+      "card_file": "seasons/S05/episode_cards.json"
+    },
+    {
+      "id": "EP039",
+      "season": "S06",
+      "youtube_title": "Что скрывал странник до событий в Огаме?",
+      "card_file": "seasons/S06/episode_cards.json"
+    },
+    {
+      "id": "EP040",
+      "season": "S06",
+      "youtube_title": "Чем небольшое поселение обязано людям из замка?",
+      "card_file": "seasons/S06/episode_cards.json"
+    },
+    {
+      "id": "EP041",
+      "season": "S06",
+      "youtube_title": "Что герой успевает спасти в поместье Огам?",
+      "card_file": "seasons/S06/episode_cards.json"
+    },
+    {
+      "id": "EP042",
+      "season": "S06",
+      "youtube_title": "Почему один Яманра нужен двум разным историям?",
+      "card_file": "seasons/S06/episode_cards.json"
+    },
+    {
+      "id": "EP043",
+      "season": "S06",
+      "youtube_title": "Почему путь к знаниям ваал лежит через осушенное озеро?",
+      "card_file": "seasons/S06/episode_cards.json"
+    },
+    {
+      "id": "EP044",
+      "season": "S06",
+      "youtube_title": "Почему разговор с Дориани меняет взгляд на ваал?",
+      "card_file": "seasons/S06/episode_cards.json"
+    },
+    {
+      "id": "EP045",
+      "season": "S06",
+      "youtube_title": "Почему искомое оружие приходится собирать на островах?",
+      "card_file": "seasons/S06/episode_cards.json"
+    },
+    {
+      "id": "EP046",
+      "season": "S06",
+      "youtube_title": "Кто распоряжается новым Ориатом?",
+      "card_file": "seasons/S06/episode_cards.json"
+    },
+    {
+      "id": "EP047",
+      "season": "S06",
+      "youtube_title": "Какие свидетельства можно вынести из чужого кошмара?",
+      "card_file": "seasons/S06/episode_cards.json"
+    },
+    {
+      "id": "EP048",
+      "season": "S07",
+      "youtube_title": "Что именно картографирует изгнанник во второй игре?",
+      "card_file": "seasons/S07/episode_cards.json"
+    },
+    {
+      "id": "EP049",
+      "season": "S07",
+      "youtube_title": "Как конец пути меняет прочтение первой фрески?",
+      "card_file": "seasons/S07/episode_cards.json"
+    },
+    {
+      "id": "EP050",
+      "season": "S07",
+      "youtube_title": "За что воюют крепости и кому служат их знаки?",
+      "card_file": "seasons/S07/episode_cards.json"
+    },
+    {
+      "id": "EP051",
+      "season": "S07",
+      "youtube_title": "Где заканчивается история Рэкласта, о которой мы можем говорить уверенно?",
+      "card_file": "seasons/S07/episode_cards.json"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "episodes": 51,
+  "seasons": 7,
+  "fields_per_card": 22,
+  "canon_facts": 76,
+  "canon_sources": 65,
+  "pilot_claim_groups": 18,
+  "pilot_aliases": 21,
+  "glossary_entries": 53,
+  "pilot_reading_forms": 37,
+  "verified_local_links": 60,
+  "pilot": {
+    "words": 1451,
+    "characters": 9511,
+    "text_tokens_est_min": 2378,
+    "text_tokens_est_max": 3805,
+    "seconds_est": 714.48,
+    "seconds_est_range": [
+      639.86,
+      847.14
+    ],
+    "blocks": 8,
+    "takes": 34,
+    "shorts": 3
+  }
+}

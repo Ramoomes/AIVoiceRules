@@ -1,0 +1,8 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"Shorts editorial manifest",
+ "type":"array","minItems":1,
+ "items":{"type":"object",
+ "required":["id","title","audio_id","first_sentence","last_sentence","game_connection","vertical_visual","appeal","description","subtitles"],
+ "properties":{"id":{"pattern":"^EP[0-9]{3}-SH[0-9]{2}$","type":"string"},"audio_id":{"type":"string","pattern":"^EP[0-9]{3}-A[0-9]{3}$"},"first_sentence":{"type":"string","minLength":1},"last_sentence":{"type":"string","minLength":1},"estimated_duration_seconds":{"type":"number","minimum":45,"maximum":65},"measured_start_seconds":{"type":"null"},"measured_end_seconds":{"type":"null"}}}
+}
